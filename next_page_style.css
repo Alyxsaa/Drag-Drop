@@ -1,0 +1,15 @@
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center; /* gitna horizontally */
+    align-items: center;     /* gitna vertically */
+    height: 100vh;
+    background: #fcfcfc;
+}
+
+canvas {
+    border: 1px solid #5e0303;
+    background-color: #ffffff;
+}
+

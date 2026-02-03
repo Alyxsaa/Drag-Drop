@@ -1,0 +1,80 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Drag and Drop BBS </title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+
+
+<body>
+
+<h1> <b>  Drag and Drop BBS  </b> </h1>
+
+<p> <b> Drag the BTS image into the BOX: </b></p>
+
+<div class="container" id="content"> 
+    <div class="drop-zone">
+ <p>Main Rapper (Rap Monster) </p> 
+ <div id="target-rm" class="box" data-member="rm" ondrop="dropHandler(event)" ondragover="dragoverHandler(event)"> </div>
+    </div>
+
+    <div class="drop-zone">
+<p>Worldwide Handsome (Jin)</p> 
+<div id="target-jin" class="box" data-member="jin" ondrop="dropHandler(event)" ondragover="dragoverHandler(event)"> </div> 
+    </div>
+
+    <div class="drop-zone">
+<p>Lead Rapper (Suga)</p> 
+<div id="target-suga" class="box" data-member="suga" ondrop="dropHandler(event)" ondragover="dragoverHandler(event)"> </div> 
+    </div>
+
+    <div class="drop-zone"> 
+<p>Main Dancer (J-Hope)</p> 
+<div id="target-hope" class="box" data-member="hope" ondrop="dropHandler(event)" ondragover="dragoverHandler(event)"> </div> 
+    </div>
+
+    <div class="drop-zone">
+<p>Main Vocalist (Jimin)</p> 
+<div id="target-jimin" class="box" data-member="jimin" ondrop="dropHandler(event)" ondragover="dragoverHandler(event)"> </div>
+    </div>
+
+    <div class="drop-zone"> 
+<p>Visual (V)</p> 
+<div id="target-v" class="box" data-member="v" ondrop="dropHandler(event)" ondragover="dragoverHandler(event)"> </div>
+    </div>
+
+    <div class="drop-zone">
+<p>Main Vocalist, Lead Dancer, Sub Rapper (Jungkook)</p> 
+<div id="target-jungkook" class="box" data-member="jungkook" ondrop="dropHandler(event)" ondragover="dragoverHandler(event)"> </div>
+    </div>
+
+
+
+<!-- Mga Images na may matching data-member din -->
+ <div id="image-pool">
+<img id="img1" data-member="rm" src="rm.jpg" draggable="true" ondragstart="dragstartHandler(event)" class="bts-img">
+<img id="img2" data-member= "jin" src= "jin.jpg" draggable= "true" ondragstart= "dragstartHandler(event)" class="bts-img">
+<img id="img3" data-member= "suga" src= "suga.jpg" draggable= "true" ondragstart= "dragstartHandler(event)" class="bts-img">
+<img id="img4" data-member= "hope" src= "j-hope.jpg" draggable= "true" ondragstart= "dragstartHandler(event)" class="bts-img">
+<img id="img5" data-member= "jimin" src= "jimin.jpg" draggable= "true" ondragstart= "dragstartHandler(event)" class="bts-img">
+<img id="img6" data-member= "v" src= "v.jpg" draggable= "true" ondragstart= "dragstartHandler(event)" class="bts-img">
+<img id="img7" data-member= "jungkook" src= "jk.jpg" draggable= "true" ondragstart= "dragstartHandler(event)" class="bts-img">
+</div>
+
+
+<script src="script.js"></script>
+
+<div style="text-align: center; margin-top: 20px;">
+    <!-- Gamitin ang <a> tag para automatic na ang lipat sa next page -->
+    <button onclick="checkAnswers()">Next Page</button> 
+</div>
+
+
+
+
+</body>
+</html>
+
